@@ -1,4 +1,4 @@
-FROM node:14.16.1-slim
+FROM node:26.15.1-slim
 
 ENV USER=csgo-bot
 
